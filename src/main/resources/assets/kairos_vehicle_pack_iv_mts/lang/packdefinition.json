@@ -1,0 +1,7 @@
+{
+  "packID": "kairos_vehicle_pack_iv_mts",
+  "packName": "Kairos Vehicle Pack",
+  "packVersion": "1.0.0",
+  "minMTSVersion": "24.0.0",
+  "packItem": "kairos_vehicle_pack_iv_mts:kairos_paint_bucket"
+}

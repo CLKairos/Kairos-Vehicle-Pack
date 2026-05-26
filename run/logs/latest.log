@@ -1,0 +1,20 @@
+[26May2026 07:01:20.885] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgedatadev, --assetIndex, 17, --assetsDir, C:\\Users\\chris\\.gradle\\caches\\neoformruntime\\assets, --gameDir, ., --fml.fmlVersion, 4.0.42, --fml.mcVersion, 1.21.1, --fml.neoForgeVersion, 21.1.231, --fml.neoFormVersion, 20240808.144430, --mod, kairos_vehicle_pack_iv_mts, --all, --output, C:\Users\chris\IdeaProjects\Kairos Vehicle Pack\src\generated\resources, --existing, C:\Users\chris\IdeaProjects\Kairos Vehicle Pack\src\main\resources]
+[26May2026 07:01:20.889] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: JVM identified as Oracle Corporation OpenJDK 64-Bit Server VM 25.0.2+10-69
+[26May2026 07:01:20.890] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 11.0.5+main.901c6ea8 starting: java version 25.0.2 by Oracle Corporation; OS Windows 11 arch amd64 version 10.0
+[26May2026 07:01:20.996] [main/INFO] [net.neoforged.fml.loading.ImmediateWindowHandler/]: ImmediateWindowProvider not loading because launch target is forgedatadev
+[26May2026 07:01:21.043] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=union:/C:/Users/chris/.gradle/caches/modules-2/files-2.1/net.fabricmc/sponge-mixin/0.15.2+mixin.0.8.7/2af2f021d8e02a0220dc27a7a72b4666d66d44ca/sponge-mixin-0.15.2+mixin.0.8.7.jar%23138!/ Service=ModLauncher Env=CLIENT
+[26May2026 07:01:21.398] [main/INFO] [net.neoforged.fml.loading.moddiscovery.locators.JarInJarDependencyLocator/]: Found 2 dependencies adding them to mods collection
+[26May2026 07:01:21.400] [main/INFO] [net.neoforged.fml.loading.moddiscovery.ModDiscoverer/]: 
+     Mod List:
+		Name Version (Mod Id)
+
+		Immersive Vehicles (formerly MTS) 24.0.0 (mts)
+		Kairos Vehicle Pack (IV-MTS) 1.0.0 (kairos_vehicle_pack_iv_mts)
+		Minecraft 1.21.1 (minecraft)
+		NeoForge 21.1.231 (neoforge)
+[26May2026 07:01:22.228] [main/INFO] [mixin/]: Compatibility level set to JAVA_21
+[26May2026 07:01:22.235] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgedatadev' with arguments [--gameDir, ., --assetsDir, C:\Users\chris\.gradle\caches\neoformruntime\assets, --assetIndex, 17, --mod, kairos_vehicle_pack_iv_mts, --all, --output, C:\Users\chris\IdeaProjects\Kairos Vehicle Pack\src\generated\resources, --existing, C:\Users\chris\IdeaProjects\Kairos Vehicle Pack\src\main\resources]
+[26May2026 07:01:22.705] [main/INFO] [net.neoforged.neoforge.data.loading.DatagenModLoader/]: Initializing Data Gatherer for mods [kairos_vehicle_pack_iv_mts]
+[26May2026 07:01:22.720] [main/INFO] [MixinExtras|Service/]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.3).
+[26May2026 07:01:27.305] [modloading-worker-0/INFO] [net.neoforged.neoforge.common.NeoForgeMod/NEOFORGE-MOD]: NeoForge mod loading, version 21.1.231, for MC 1.21.1
+[26May2026 07:01:27.475] [modloading-worker-0/ERROR] [mts/]: MTSERROR: Welcome to MTS VERSION: 24.0.0

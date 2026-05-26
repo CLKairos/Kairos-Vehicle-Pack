@@ -1,0 +1,15 @@
+{
+	"definitions": [
+		{
+			"name": "§3UNU Aurornis (Template) §7[FI-325-LFA]",
+			"subName": "_template",
+			"partTones": ["_template", "_template", "_template"],
+			"extraMaterials": []
+		}
+	],
+	
+	"general": {
+		"packID": "unucivil",
+		"systemName": "unucivil_plane_unu_aurornis"
+	}
+}
